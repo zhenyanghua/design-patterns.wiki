@@ -8,4 +8,4 @@
 # Questions to discuss
 1. What are the common use cases to apply a singleton pattern?
 2. What are the advantages to use a singleton pattern?
-3. Analyze some program you have designed to identify places where patterns would be useful and decide whether the use of the single pattern is justified in each case.
+3. Analyze some program you have designed to identify places where the singleton pattern would be useful and decide whether the use of the single pattern is justified.
