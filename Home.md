@@ -1,1 +1,18 @@
-Welcome to the design-patterns wiki!
+This is an event happens every Tuesday 12:30 PM to 1:00 PM Eastern Time. I will send out a topic and material a week before the meetup. Feel free to skip it if you are not interested or not available. But if you plan to attend, I strongly encourage you to read the material I send in advance so that you might be more engaging in the discussion.
+
+The idea is similar to a book group -- we spend about 30 minutes every week reading and practicing the material I send, and the next Tuesday we gather together to share our practical experience with the programming language of your choice. If you'd like to use a few minutes to share how you creatively implement something very cool using the related concept of this topic, you are very welcome.
+
+To sum up,
+
+### Time:
+Every Tuesday 12:30 PM to 1:00 PM Eastern Time.
+
+### Where:
+woolpert.webex.com/meet/hua
+
+### Topic:
+Will be sent one week before along with the reading and practice material.
+
+### Length of Reading and practice:
+5 to 10 minutes for reading
+10 to 20 minutes for practice.
