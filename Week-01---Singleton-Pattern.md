@@ -1,6 +1,8 @@
 # Things to do before the discussion
 ## Reading Materials
 1. [https://en.wikipedia.org/wiki/Singleton_pattern](https://en.wikipedia.org/wiki/Singleton_pattern) (10 minutes reading)
+2. [Optional][Implementing Singleton in C#](https://msdn.microsoft.com/en-us/library/ff650316.aspx) (10 minutes reading)
+3. [Optional][Implementing Singleton in Java](https://www.javaworld.com/article/2073352/core-java/simply-singleton.html) (20 minutes reading)
 
 ## Practice Materials
 1. Write the minimal code to implement a singleton pattern in your favorite language. (5 minutes practice)
