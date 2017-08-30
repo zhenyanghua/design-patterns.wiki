@@ -4,6 +4,9 @@
 
 ## Practice Materials
 1. Write the minimal code to implement a singleton pattern in your favorite language. (5 minutes practice)
+2. Can you make your implementation lazily loaded? (5 minutes)
+3. Can you make your implementation thread-safe? (5 minutes)
+4. Can you write a test for your implementation? (5 minutes)
 
 # Questions to discuss
 1. What are the common use cases to apply a singleton pattern?
