@@ -5,8 +5,10 @@
 3. *[Optional]* [Telescoping Constructor anti-pattern](https://medium.com/@modestofiguereo/design-patterns-2-the-builder-pattern-and-the-telescoping-constructor-anti-pattern-60a33de7522e) (5 minutes reading)
 
 ## Practice Materials
-1. Write the minimal code to implement a `PizzaBuilder` class using builder pattern in your favorite language. (5 minutes practice)
-2. Can you write a test for your implementation? (10 minutes)
+Pick #1 or #2
+1. Write the minimal code to implement a `PizzaBuilder` class using builder pattern in your favorite language. (10 minutes practice)
+2. Write the minimal code to implement a `StringBuilder` class using builder pattern in your favorite language. (10 minutes practice)
+3. Can you write a test for your implementation? (10 minutes)
 
 # Questions to discuss
 1. What are the advantages to use a builder pattern?
