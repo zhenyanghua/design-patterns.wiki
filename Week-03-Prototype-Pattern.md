@@ -6,7 +6,7 @@
 
 ## Practice Materials
 Pick #1 or #2
-1. Write the minimal code to implement a `Registry` class using **prototype pattern** in your favorite language. (10 minutes practice)
+1. Write the minimal code to implement a `Registry` class using **prototype pattern** in your favorite language. (20 minutes practice)
 
 > The `Registry` class should keep a record of all registered class instances as prototypes so that when an item in the registry is retrieved, a copy of the prototype instance will be created and returned instead of a fresh new instance. For simplicity, assume shadow copy is sufficient for the need.
 
