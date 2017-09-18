@@ -7,7 +7,8 @@
 ## Practice Materials
 1. Write the minimal code to implement a `Registry` class using **prototype pattern** in your favorite language. (20 minutes practice)
 
-> The `Registry` class should keep a record of all registered class instances as prototypes so that when an item in the registry is retrieved, a copy of the prototype instance will be created and returned instead of a fresh new instance. For simplicity, assume shallow copy is sufficient for the need.
+> The `Registry` class should keep a record of all registered class instances as prototypes so that when an item in the registry is retrieved, a copy of the prototype instance will be created and returned instead of a fresh new instance. For simplicity, assume shallow copy is sufficient for the need. 
+> [Example](https://github.com/zhenyanghua/design-patterns/tree/master/PrototypePatternExample/src/main/java/com/leafyjava/tutorials)
 
 2. Can you write a test for your implementation? (10 minutes)
 
