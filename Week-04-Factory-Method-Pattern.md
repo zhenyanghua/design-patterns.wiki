@@ -8,10 +8,11 @@
 
 > The `CheeseCakeFactory` class should have the following features:
 
-*. It has a private constructor
-*. It only contains static methods.
-*. The static method should return a common interface or Abstract class as type that is a super class for all possible returned instance types.
-*. The logic of instance creation should not be in the factory class but in the a separate class that extends an abstract class as their common interface.
+* It has a private constructor
+* It only contains static methods.
+* The static method should return a common interface or Abstract class as type that is a super class for all possible returned instance types.
+* The logic of instance creation should not be in the factory class but in a separate class that extends an abstract class as their common interface.
+
 > [Example](https://github.com/zhenyanghua/design-patterns/tree/master/FactoryPatternExample/src/main/java/com/leafyjava/tutorials)
 
 2. Can you write a test for your implementation? (10 minutes)
