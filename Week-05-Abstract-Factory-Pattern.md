@@ -12,7 +12,7 @@
 * each concrete factory class should manage their own type of dessert. (Factory)
 * each dessert type class should have their own concrete dessert making implementation. (Domain Implementation)
 
-> [Example](https://github.com/zhenyanghua/design-patterns/tree/master/AbstractFactoryPatternExample/src/main/java/com/leafyjava/tutorials)
+> [Example](https://github.com/zhenyanghua/design-patterns/tree/master/AbstractFactoryPatternExample/src/main/java/com/leafyjava/tutorials/abstractfactory)
 
 2. Can you write a test for your implementation? (10 minutes)
 
