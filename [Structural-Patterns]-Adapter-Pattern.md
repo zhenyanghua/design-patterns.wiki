@@ -4,8 +4,8 @@
 2. *[Optional]* [Adapter Pattern in C#](http://www.c-sharpcorner.com/UploadFile/40e97e/adapter-pattern-in-C-Sharp/) (10 minutes reading)
 
 ## Practice Materials
-1. Write the minimal code to implement a `DataSourceShapefileAdapter` class using **adapter pattern** that wraps a `DataSourceShapefile` class such that it conforms to a common interface `DataSource`. (20 minutes practice)
-2. Write the minimal code to implement a `DataSourceGeoDataBaseAdapter` class using **adapter pattern** that wraps a `DataSourceGeoDataBase` class such that it conforms to a common interface `DataSource`. (5 minutes practice)
+1. Write the minimal code to implement a `DataSourceShapefileAdapter` class using **adapter pattern** that wraps a `DataSourceShapefile` class such that the `DataSourceShapefileAdapter` conforms to a common interface `DataSource`. (20 minutes practice)
+2. Write the minimal code to implement a `DataSourceGeoJsonAdapter` class using **adapter pattern** that wraps a `DataSourceGeoJson` class such that the `DataSourceGeoJsonAdapter` conforms to a common interface `DataSource`. (5 minutes practice)
 
 > The `DataSource` interface should have the following methods:
 
