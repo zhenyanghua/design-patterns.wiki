@@ -10,7 +10,7 @@
 > The `DataSource` interface should have the following methods:
 
 * `String getName()`
-* `int getProjectionId()`
+* `int getProjectionCode()`
 * `String getSchema()`
 
 > [Example](https://github.com/zhenyanghua/design-patterns/tree/master/AdapterPatternExample/src/main/java/com/leafyjava/tutorials/adapter)
