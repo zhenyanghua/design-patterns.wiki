@@ -10,8 +10,7 @@
 > The `DataSource` interface should have the following methods:
 
 * `String getName()`
-* `long getSizeInByte()`
-* `int getRowCount()`
+* `int getProjectionId()`
 * `String getSchema()`
 
 > [Example](https://github.com/zhenyanghua/design-patterns/tree/master/AdapterPatternExample/src/main/java/com/leafyjava/tutorials/adapter)
