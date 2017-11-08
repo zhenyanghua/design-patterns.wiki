@@ -3,7 +3,11 @@
 1. [https://en.wikipedia.org/wiki/Bridge_pattern](https://en.wikipedia.org/wiki/Bridge_pattern) (10 minutes reading)
 
 ## Practice Materials
-Placeholder
+1. Write a `DepositService` interface that parameterize the `DepositDao` interface of which the implementation of the `DepositDao` could be swapped with a different implementation easily. 
+
+*Advanced* - Bridge Pattern is the corner stone of Dependency Injection technique, could you use Dependency Injection to implement a Bridge Pattern?
+
+
 
 2. Can you write a test for your implementation? (10 minutes)
 
