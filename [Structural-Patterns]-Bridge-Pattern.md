@@ -7,7 +7,7 @@
 
 *Advanced* - Bridge Pattern is the corner stone of Dependency Injection technique, could you use Dependency Injection to implement a Bridge Pattern?
 
-> [Example](https://github.com/zhenyanghua/design-patterns/tree/master/AdapterPatternExample/src/main/java/com/leafyjava/tutorials/adapter)
+> [Example](https://github.com/zhenyanghua/naive-dependency-injection-java/tree/master/src/io/hua/test)
 
 2. Can you write a test for your implementation? (10 minutes)
 
