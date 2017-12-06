@@ -12,6 +12,7 @@
 2. Can you write a test for your implementation? (5 minutes)
 
 > [Example](https://github.com/zhenyanghua/design-patterns/tree/master/DecoratorPatternExample)
+![Balsam Fir](http://www.realchristmastrees.org/portals/22/Images/Tree%20Types/balsamfir2.jpg)
 
 # Questions to discuss
 1. What are the advantages to use a **Decorator pattern**?
