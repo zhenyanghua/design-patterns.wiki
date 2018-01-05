@@ -10,3 +10,4 @@
 1. What are some useful applicability of Aspect Oriented Programming?
 2. What are those existing library that we could use for Aspect Oriented Programming?
 3. What are the downside of using Aspect Oriented Programming?
+4. Is the argument "I must pick either AOP or OOP" correct?
