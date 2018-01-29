@@ -5,7 +5,7 @@
 ## Practice Materials
 1. create a digital song store for selling songs (like iTunes store, etc.). Treat song as flyweight.
 
-> [Example]()
+> [Song Example](https://github.com/zhenyanghua/design-patterns/tree/master/FlyweightPatternExample/src/main/java)
 
 ### Notes for Collaborations
 > State that a flyweight needs to function must be characterized as either intrinsic or extrinsic. Intrinsic state is stored in the ConcreteFlyweight object; extrinsic state is stored or computed by Client objects. Clients pass this state to the flyweight when they invoke its operations.
