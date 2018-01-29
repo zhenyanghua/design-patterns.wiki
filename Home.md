@@ -8,7 +8,7 @@ To sum up,
 Every Tuesday 12:30 PM to 1:00 PM Eastern Time.
 
 ### Where:
-[woolpert.webex.com/meet/hua](woolpert.webex.com/meet/hua)
+[woolpert.webex.com/meet/hua](https://woolpert.webex.com/meet/hua)
 
 ### Topic:
 Will be sent earlier that week along with the reading and practice material.
