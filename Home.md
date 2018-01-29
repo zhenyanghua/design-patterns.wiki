@@ -11,7 +11,7 @@ Every Tuesday 12:30 PM to 1:00 PM Eastern Time.
 woolpert.webex.com/meet/hua
 
 ### Topic:
-Will be sent one week before along with the reading and practice material.
+Will be sent earlier that week along with the reading and practice material.
 
 ### Length of Reading and practice:
 5 to 10 minutes for reading
