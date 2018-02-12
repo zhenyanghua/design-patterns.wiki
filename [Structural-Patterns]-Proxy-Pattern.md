@@ -4,11 +4,14 @@
 2. [Protection Proxy in C#](https://www.dotnetperls.com/protection-proxy) (15 minutes reading)
 
 ## Practice Materials
-1. Add a security proxy layer to the a Plain Old (*) Object class so that all setters in that class are secured by the proxy layer.
+1. Add a protection proxy layer to the a Plain Old (*) Object class so that all setters in that class are secured by the proxy layer.
 
-> [Security Proxy Example]()
+> [Protection Proxy Example]()
 
 > Components:
+> 1. Protection Proxy (Check if the caller has the access permissions required to perform a request)
+> 2. Subject (A common interface for RealSubject and Proxy so that a Proxy can be used anywhere a RealSubject is expected)
+> 3. RealSubject (The real object that the Proxy represents)
 
 # Questions to discuss
 1. What are the differences between Proxy, Decorator, Adapter Patterns?
