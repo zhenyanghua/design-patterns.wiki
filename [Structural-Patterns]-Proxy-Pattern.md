@@ -6,7 +6,7 @@
 ## Practice Materials
 1. Add a protection proxy layer to the a Plain Old (*) Object class so that all setters in that class are secured by the proxy layer.
 
-> [Protection Proxy Example]()
+> [Protection Proxy Example](https://github.com/zhenyanghua/design-patterns/tree/master/ProxyPatternExample/src/main/java)
 
 > Components:
 > 1. Protection Proxy (Check if the caller has the access permissions required to perform a request)
