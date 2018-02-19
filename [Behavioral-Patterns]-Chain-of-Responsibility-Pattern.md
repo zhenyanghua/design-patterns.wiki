@@ -13,8 +13,10 @@
  > 4. If the authorization is approved
  >  - *False* - return *Invalid authorization*
  > 5. return *Resource*
-
-> [Naive Security Chain Example]()
+ >
+ > Tip - you may create a Helper class to handle some conditional logics
+ 
+> [Naive Security Chain Example](https://github.com/zhenyanghua/design-patterns/tree/master/ChainOfResponsibilityPatternExample/src/main/java)
 
 > Components:
 > 1. Handler (Interface for handling requests)
