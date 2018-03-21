@@ -7,7 +7,7 @@
  >
  > Tip - Stack is a useful data structure to keep track of operations. However, to create a fixed size stack, you may consider implementing a custom data structure that uses a double-ended queue.
  
-> [Naive Operation Manager Example -- A Document Write](https://github.com/zhenyanghua/design-patterns/tree/master/CommandPatternExample/src/main/java)
+> [Naive Operation Manager Example -- A Document Writer](https://github.com/zhenyanghua/design-patterns/tree/master/CommandPatternExample/src/main/java)
 
 > Components:
 > 1. Command (The common interface that has the `execute` and `undo` methods)
