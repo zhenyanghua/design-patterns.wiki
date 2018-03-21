@@ -1,0 +1,22 @@
+# Things to do before the discussion
+## Reading Materials
+1. [https://en.wikipedia.org/wiki/Command_pattern](https://en.wikipedia.org/wiki/Command_pattern) (20 minutes reading)
+
+## Practice Materials
+1. Use the **Command Pattern** to create a naive undo manager that can execute a sequence of operations and undo the last 3 operations.
+ >
+ > Tip - Stack is a good data structure to keep track of operations.
+ 
+> [Naive Undo Manager Example](https://github.com/zhenyanghua/design-patterns/tree/master/CommandExample/src/main/java)
+
+> Components:
+> 1. Command (The common interface that has the `execute` and `undo` methods)
+> 2. ConcreteCommand (The actual command that implements the `Command` interface, and takes a receiver and call its member methods.)
+> 2. Client (The entry class that create the command and its receiver)
+> 3. Receiver (The class that will be used in a command)
+> 4. Invoker (The class that invoke a command)
+> 5. Stack (The object that keeps track of most recent executed commands, to undo, the stack just pops the last commands and execute its `undo` method.)
+
+# Questions to discuss
+1. What are the common use cases to apply a **Command Pattern**?
+2. What features are there in the application when you see that you should apply the **Command Pattern**?
