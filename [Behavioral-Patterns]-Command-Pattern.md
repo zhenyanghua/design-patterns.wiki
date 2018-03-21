@@ -3,7 +3,7 @@
 1. [https://en.wikipedia.org/wiki/Command_pattern](https://en.wikipedia.org/wiki/Command_pattern) (20 minutes reading)
 
 ## Practice Materials
-1. Use the **Command Pattern** to create a naive operation manager that can execute a sequence of operations and undo the last **3** operations. (For beginner player, you may skip the requirement for only undo the last **3** operations. For advanced player, you are expected to restrict the manager to only undo the last **3** operations.)
+1. Use the **Command Pattern** to create a naive operation manager that can execute a sequence of operations and undo the last **3** operations. (For beginner player, you may skip the requirement that only undo the last **3** operations, instead, you should undo all of the operations. For the advanced player, you are expected to restrict the manager to only undo the last **3** operations.)
  >
  > Tip - Stack is a useful data structure to keep track of operations. However, to create a fixed size stack, you may consider implementing a custom data structure that uses a double-ended queue.
  
