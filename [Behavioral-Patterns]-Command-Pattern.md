@@ -11,11 +11,11 @@
 
 > Components:
 > 1. Command (The common interface that has the `execute` and `undo` methods)
-> 2. ConcreteCommand (The actual command that implements the `Command` interface, and takes a receiver and call its member methods.)
-> 2. Client (The entry class that create the command and its receiver)
+> 2. ConcreteCommand (The actual command that implements the `Command` interface, and takes a receiver and calls its member methods.)
+> 2. Client (The entry class that creates the command and its receiver)
 > 3. Receiver (The class that will be used in a command)
-> 4. Invoker (The class that invoke a command)
-> 5. Stack (The object that keeps track of most recent executed commands, to undo, the stack just pops the last commands and execute its `undo` method.)
+> 4. Invoker (The class that invokes a command)
+> 5. Stack (The object that keeps track of most recent executed commands. To undo, the stack just pops the last commands and executes its `undo` method.)
 
 # Questions to discuss
 1. What are the common use cases to apply a **Command Pattern**?
