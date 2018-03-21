@@ -3,11 +3,11 @@
 1. [https://en.wikipedia.org/wiki/Command_pattern](https://en.wikipedia.org/wiki/Command_pattern) (20 minutes reading)
 
 ## Practice Materials
-1. Use the **Command Pattern** to create a naive undo manager that can execute a sequence of operations and undo the last 3 operations.
+1. Use the **Command Pattern** to create a naive operation manager that can execute a sequence of operations and undo the last 3 operations.
  >
  > Tip - Stack is a good data structure to keep track of operations.
  
-> [Naive Undo Manager Example](https://github.com/zhenyanghua/design-patterns/tree/master/CommandPatternExample/src/main/java)
+> [Naive Operation Manager Example](https://github.com/zhenyanghua/design-patterns/tree/master/CommandPatternExample/src/main/java)
 
 > Components:
 > 1. Command (The common interface that has the `execute` and `undo` methods)
