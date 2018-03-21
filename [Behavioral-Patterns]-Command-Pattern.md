@@ -7,7 +7,7 @@
  >
  > Tip - Stack is a good data structure to keep track of operations.
  
-> [Naive Undo Manager Example](https://github.com/zhenyanghua/design-patterns/tree/master/CommandExample/src/main/java)
+> [Naive Undo Manager Example](https://github.com/zhenyanghua/design-patterns/tree/master/CommandPatternExample/src/main/java)
 
 > Components:
 > 1. Command (The common interface that has the `execute` and `undo` methods)
