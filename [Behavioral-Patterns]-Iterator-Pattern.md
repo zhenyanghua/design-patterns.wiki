@@ -5,7 +5,7 @@
 ## Practice Materials
 1. Create a class called `Polyline` that implements the iterator pattern. 
 
-- The `Polyline` class could be used inside of a `foreach` loop to retrieve the each segment without exposing the index of them.
+- The `Polyline` class could be used inside of a `foreach` loop to retrieve the each point without exposing the index of them.
 - The `Polyline` class should provide methods to extend and trim the polyline. 
 - The `Polyline` class can only use the array as underlining data structure.
  
