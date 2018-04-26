@@ -12,7 +12,7 @@
  
 > Tip - each language has their own interface to the iterator pattern, take advantage of that to implement the `Polyline` class.
  
-[Example]()
+[Polyline Example](https://github.com/zhenyanghua/design-patterns/blob/master/IteratorPatternExample/src/main/java/Polyline.java)
 
 # Questions to discuss
 1. What are the benefits using the iterator pattern?
