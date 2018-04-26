@@ -5,11 +5,12 @@
 ## Practice Materials
 1. Create a class called `Polyline` that implements the iterator pattern. 
 
-- The `Polyline` class could be used inside of a `foreach` loop to retrieve the each point without exposing the index of them.
-- The `Polyline` class should provide methods to extend and trim the polyline. 
+- The `Polyline` class could be used inside of a `foreach` loop to retrieve each point without exposing the index of them.
+- The `Polyline` class should provide methods to extend polyline. 
+- The `Polyline` class should provide methods to remove points from polyline over the iteration.
 - The `Polyline` class can only use the array as underlining data structure.
  
-> Tip - each language has their own interface for the iterator pattern, take advantage of that to implement the `Polyline` class.
+> Tip - each language has their own interface to the iterator pattern, take advantage of that to implement the `Polyline` class.
  
 [Example]()
 
