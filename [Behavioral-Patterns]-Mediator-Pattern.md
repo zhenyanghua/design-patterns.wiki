@@ -21,4 +21,4 @@
 
 # Questions to discuss
 1. What are the common use cases to apply a **Mediator Pattern**?
-2. How do we submodulize a mediator so that it doesn't grow into a class has too many responsibilities?
+2. How do we submodularize a mediator so that it doesn't grow into a class has too many responsibilities?
